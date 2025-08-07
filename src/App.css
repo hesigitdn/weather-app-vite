@@ -1,0 +1,50 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 30px;
+}
+h1 {
+  margin-bottom: 20px;
+}
+.weather-card {
+  background: rgba(255,255,255,0.8);
+  border-radius: 20px;
+  padding: 24px 32px;
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.15);
+  text-align: center;
+  margin-top: 24px;
+}
+.weather-info {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.temp {
+  font-size: 2.4rem;
+  font-weight: bold;
+}
+.search-bar input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-right: 8px;
+}
+.search-bar button, .location-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #66a6ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 12px;
+}
+.error {
+  color: red;
+  margin-top: 12px;
+}
